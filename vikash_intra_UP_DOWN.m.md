@@ -1,6 +1,6 @@
-## # <vikash_intra_UP_DOWN.m>
+##  <vikash_intra_UP_DOWN.m>
 
-### ## \\\Input argument/s:\\\             *.abf file containing Intracellualr recording on one channel and LFP on another channel. 
+### Input argument/s:             *.abf file containing Intracellualr recording on one channel and LFP on another channel. 
 
 
 The purpose of this script is to extract useful bandwidths and theta values specific to the brain region of recording or anesthesia. This scripts starts with the processing of intracellular recording.First thing it does to the intracellular data is to median filter it with a user defined median filter window. The second step is to
