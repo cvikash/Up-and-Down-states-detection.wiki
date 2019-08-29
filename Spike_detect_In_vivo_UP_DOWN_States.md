@@ -1,3 +1,4 @@
+## <Spike_detect_In_vivo_UP_DOWN_States>
 ###  Input arguments: .abf file containing LFP recording on one channel and juxta recording on another
 
 ###                           **frequency bands for state detection. Ex. [1 2;2 4]
