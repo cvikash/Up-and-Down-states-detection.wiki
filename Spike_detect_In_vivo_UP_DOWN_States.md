@@ -1,5 +1,6 @@
 ###  Input arguments: .abf file containing LFP recording on one channel and juxta recording on another
-                       ###    **frequency bands for state detection. Ex. [1 2;2 4]
+
+###                           **frequency bands for state detection. Ex. [1 2;2 4]
 ###                           **minimum period between states
 ###                           **minimum periods of a state
 
