@@ -1,4 +1,4 @@
-Welcome to the Up-and-Down-states-detection wiki!
+!https://github.com/cvikash/Up-and-Down-states-detection/blob/master/Bacci%20Lab/Final_version%20LFP_processing%20scripts/fig6_LFP_UP_DOWN.png!Welcome to the Up-and-Down-states-detection wiki!
 
 These scripts are based on two papers mentioned above, Mukovski and Saleem. Up and Down states are detected based on the phase of LFP at low frequency bands <10 Hz in general. Here I explain in brief about the scripts being used to detect Up and Down states.
 
